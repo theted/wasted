@@ -30,6 +30,8 @@ wasted
 # 1 hour 51 minutes 51 seconds wasted waiting on 11 commands during 5 days.
 ```
 
+![Terminal running wasted with no arguments: tables of top commands and paths by wasted time, the longest waits, commands over 60s, failed commands, weekly totals and the latest commands, ending with the total time wasted](docs/screenshot.webp)
+
 ## Installation (Linux)
 
 You can link these scripts into a directory on your `PATH`.
